@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Private Exchange — Opulenza</title>
+<meta name="description" content="">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="ambient-layer"></div>
+<div class="particles" style="position:fixed;z-index:0;opacity:.6"></div>
+<main class="position-relative" style="z-index:10">
+<header class="floating-nav">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="o">O</span>
+      <span class="word d-none d-sm-inline">OPULENZA</span>
+    </a>
+    <nav><a href="lobby.html" data-page="lobby" class="">Lobby</a><a href="communities.html" data-page="communities" class="">Communities</a><a href="auctions.html" data-page="auctions" class="">Auctions</a><a href="experiences.html" data-page="experiences" class="">Experiences</a><a href="trade.html" data-page="trade" class="active">Trade</a><a href="concierge.html" data-page="concierge" class="">Concierge</a><a href="vault.html" data-page="vault" class="">Vault</a><a href="profile.html" data-page="profile" class="">Profile</a></nav>
+    <div class="avatar">A</div>
+  </div>
+</header>
+
+<div class="page-header">
+  <span class="eyebrow" id="tradeCategoryEyebrow">— Private Exchange —</span>
+  <h1>List Your <span class="font-serif-lux text-gold-gradient">Asset</span></h1>
+  <p class="subtitle">Submit your asset for review before it enters the Private Exchange.</p>
+  <div class="gold-divider mt-4"></div>
+</div>
+
+<section class="container" style="max-width:1024px" id="tradeRoot">
+  <a href="trade.html" class="text-gold" style="font-size:10px;letter-spacing:.4em;text-transform:uppercase">← All Exchanges</a>
+  <div id="stepper" class="stepper mt-4"></div>
+  <div class="glass glow-border mt-4 p-4 p-md-5" style="min-height:460px">
+    <div id="pane"></div>
+  </div>
+  <div class="d-flex justify-content-between mt-4">
+    <button id="prevBtn" class="btn-ghost">← Previous</button>
+    <button id="nextBtn" class="btn-luxury">Continue →</button>
+  </div>
+</section>
+</main>
+<footer class="position-relative pt-5 pb-4" style="border-top:1px solid oklch(0.78 0.13 82 / 0.1)">
+  <div class="container">
+    <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-4">
+      <div class="monogram">
+        <div class="ring"><span>OR</span></div>
+        <div class="stack"><span class="name">OPULENZA</span><span class="sub">R E S E R V E</span></div>
+      </div>
+      <nav class="d-flex flex-wrap gap-4" style="font-size:10px;letter-spacing:.4em;text-transform:uppercase">
+        <a href="#">Privacy</a><a href="#">Concierge</a><a href="#">Membership</a><a href="#">Contact</a>
+      </nav>
+    </div>
+    <div class="gold-divider my-4" style="width:100%"></div>
+    <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-2" style="font-size:10px;letter-spacing:.35em;text-transform:uppercase;color:oklch(01 0.02 70 / 1)">
+      <span>© MMXXVI Opulenza Reserve — Sovereign &amp; Private</span>
+      <span class="font-serif-lux text-gold" style="font-size: 15px;text-transform:none;letter-spacing:normal;opacity:.7">Discretion is the highest luxury.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script>initTradeWizard();</script>
+</body>
+</html>
